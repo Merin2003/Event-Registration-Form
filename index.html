@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<form>
+    <h2>Event Registration</h2>
+
+    <label>Full Name *</label>
+    <input type="text" required>
+
+    <label>Email *</label>
+    <input type="email" required>
+
+    <label>Contact Number *</label>
+    <input type="number" required>
+
+    <label>Gender *</label>
+    <div class="inline">
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+    </div>
+
+    <label>Events Interested *</label>
+    <div class="inline">
+        <input type="checkbox"> Workshop
+        <input type="checkbox"> Seminar
+        <input type="checkbox"> Hackathon
+    </div>
+
+    <label>Department *</label>
+    <select required>
+        <option value="">--Select--</option>
+        <option>Computer Science</option>
+        <option>Electronics</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+    </select>
+
+    <label>College Name *</label>
+    <input type="text" required>
+
+    <label>Message</label>
+    <textarea rows="3"></textarea>
+
+    <div class="inline">
+        <input type="checkbox" required> I agree to Terms & Conditions
+    </div>
+
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
+w
